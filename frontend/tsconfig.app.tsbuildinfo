@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/api.ts","./src/main.tsx","./src/types.ts","./src/utils.ts","./src/components/columnmapper.tsx","./src/components/exportpanel.tsx","./src/components/fieldtypebadge.tsx","./src/components/fileuploader.tsx","./src/components/schemaselector.tsx","./src/components/stepper.tsx","./src/components/validationgrid.tsx"],"version":"5.9.3"}

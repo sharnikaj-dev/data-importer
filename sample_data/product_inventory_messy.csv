@@ -1,0 +1,12 @@
+SKU,Product Name,Unit Price,Stock Quantity,Category,Warehouse
+SKU-1001,Wireless Mouse,29.99,140,electronics,WH-1
+sku-1002,Mechanical Keyboard,89.50,55,electronics,WH-1
+SKU-1003,USB-C Hub,"$49.99",210,electronics,WH-2
+SKU-1004,Monitor Stand,abc,12,home,WH-2
+SKU-1005,Desk Lamp,39.00,12.5,home,WH-1
+SKU-1006,Camping Tent,199.00,30,outdoors,WH-3
+SKU-1007,,15.00,8,other,WH-3
+SKU-1008,Bluetooth Speaker,59.99,,electronics,WH-2
+SKU-1009,Office Chair,149.00,4,furniture,WH-2
+,Ergonomic Footrest,25.00,17,home,WH-1
+SKU-1011,Water Bottle,12.50,500,outdoors,
